@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Service</title>
+  <link rel="stylesheet" href="service.css">
+ 
+
+</head>
+<body>
+
+<div class="otp-container">
+  <div class="tabs">
+    <label for="service-registration">Service Registration</label>
+  </div>
+
+  <form class="otp-form" id="service-registration" action="#" method="POST">
+    <label for="name">Full name <span>*</span></label>
+    <input type="text" id="name" name="name" placeholder="Full name" required />
+
+    <label for="mobile">Mobile Number <span>*</span></label>
+    <input type="text" id="mobile" name="mobile" placeholder="Mobile Number" required pattern="\d{10}" title="Please enter exactly 10 digits" />
+
+    <p class="info">Please enter 10 digits mobile number without space.</p>
+
+    <label for="address">Address <span>*</span></label>
+    <input type="text" id="address" name="address" placeholder="Address" required />
+    <p class="info">Please enter your registered address.</p>
+
+    <label for="email">Email address <span>*</span></label>
+    <input type="email" id="email" name="email" placeholder="Registered Email address (case sensitive)" required />
+    <p class="info">Please enter registered email address for verification.</p>
+	
+	<label for="applianceType">Appliance(s) Needing Service *</label><br>
+<select id="applianceType" name="applianceType[]" multiple required style="width: 100%; height: 120px;">
+<option value="" disabled selected>-- Choose an appliance --</option>
+  <option value="Air Conditioner">Air Conditioner</option>
+  <option value="Refrigerator">Refrigerator</option>
+  <option value="Washing Machine">Washing Machine</option>
+  <option value="Microwave Oven">Microwave Oven</option>
+  <option value="Water Heater">Water Heater</option>
+  <option value="Ceiling Fan">Ceiling Fan</option>
+  <option value="Television">Television</option>
+  <option value="Lighting Fixtures">Lighting Fixtures</option>
+  <option value="Other">Other</option>
+</select>
+<label for="selectedAppliances">Selected Appliances</label>
+  <textarea id="selectedAppliances" readonly placeholder="Your selected appliances will appear here..."></textarea>
+
+
+
+
+
+    <button type="submit">Submit Registration</button>
+  </form>
+</div>
+
+</body>
+</html>

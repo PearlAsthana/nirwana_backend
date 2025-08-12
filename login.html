@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login</title>
+  <link rel="stylesheet" href="login.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+</head>
+<body>
+
+  <div class="page">
+    <div class="container">
+      <div class="left">
+        <div class="login">Login</div>
+        <div class="eula">
+          By logging in you agree to the long terms of the company.nir 
+        </div>
+      </div>
+      <div class="right">
+        <svg viewBox="0 0 320 300">
+          <defs>
+            <linearGradient id="linearGradient" x1="13" y1="193.5" x2="307" y2="193.5" gradientUnits="userSpaceOnUse">
+              <stop style="stop-color:#ff00ff;" offset="0" />
+              <stop style="stop-color:#ff0000;" offset="1" />
+            </linearGradient>
+          </defs>
+          <path
+            d="m 40,120 240,0 c 0,0 25,1 25,35 0,34 -25,35 -25,35 h -240 c 0,0 -25,4 -25,38.5 0,34.5 25,38.5 25,38.5 h 215
+               c 0,0 20,-1 20,-25 0,-24 -20,-25 -20,-25 h -190 c 0,0 -20,2 -20,25 0,24 20,25 20,25 h 168.6"
+            fill="none"
+            stroke="url(#linearGradient)"
+            stroke-width="4"
+            stroke-dasharray="240 1386"
+          />
+        </svg>
+
+        <form class="form" id="loginForm">
+          <label for="email">Email</label>
+          <input type="email" id="email" required>
+
+          <label for="password">Password</label>
+          <input type="password" id="password" required>
+
+          <button type="submit" id="submit">Submit</button>
+        </form>
+		<p style="color: #f1f1f2; margin: 20px 40px 0 40px; font-size: 14px;">
+  Don't have an account? 
+  <a href="register.html" style="color: #ff00ff; text-decoration: none;">Register here</a>
+</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    var current = null;
+
+    document.querySelector('#email').addEventListener('focus', function () {
+      if (current) current.pause();
+      current = anime({
+        targets: 'path',
+        strokeDashoffset: { value: 0, duration: 700, easing: 'easeOutQuart' },
+        strokeDasharray: { value: '240 1386', duration: 700, easing: 'easeOutQuart' }
+      });
+    });
+
+    document.querySelector('#password').addEventListener('focus', function () {
+      if (current) current.pause();
+      current = anime({
+        targets: 'path',
+        strokeDashoffset: { value: -336, duration: 700, easing: 'easeOutQuart' },
+        strokeDasharray: { value: '240 1386', duration: 700, easing: 'easeOutQuart' }
+      });
+    });
+
+    document.querySelector('#submit').addEventListener('focus', function () {
+      if (current) current.pause();
+      current = anime({
+        targets: 'path',
+        strokeDashoffset: { value: -730, duration: 700, easing: 'easeOutQuart' },
+        strokeDasharray: { value: '530 1386', duration: 700, easing: 'easeOutQuart' }
+      });
+    });
+
+    document.querySelector('#loginForm').addEventListener('submit', function (e) {
+      e.preventDefault(); 
+
+      const email = document.getElementById('email').value.trim();
+      const password = document.getElementById('password').value.trim();
+
+      if (!email || !password) {
+        alert('Please fill in all fields.');
+        return;
+      }
+
+      alert('Login successful!\nEmail: ' + email);
+    });
+  </script>
+
+</body>
+</html>
+

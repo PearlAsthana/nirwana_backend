@@ -1,0 +1,239 @@
+body {
+      background-color: #ddead1;
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    /* Top Navbar (brand only) */
+    .top-nav {
+      background-color: #66785F;
+      color: white;
+      padding: 15px 0;
+    }
+
+    .brand-name {
+      font-size: 2rem;
+      font-weight: bold;
+      color: white;
+    }
+
+    /* Bottom Navbar with links and profile */
+    .nav-links-bar {
+      background-color: #91AC8F;
+      position: relative;
+    }
+
+    .nav-links-bar .nav-link {
+      color: white;
+      font-weight: 500;
+      padding: 12px 16px;
+      transition: background 0.3s;
+    }
+
+    .nav-links-bar .nav-link:hover {
+      background-color: #91AC8F;
+      color: #ffdd57;
+      border-radius: 5px;
+    }
+
+    /* Profile icon styling inside navbar */
+    .profile-container {
+      cursor: pointer;
+      color: white;
+      font-size: 1.8rem;
+      margin-left: 15px;
+      display: flex;
+      align-items: center;
+    }
+
+    /* Sidebar overlay */
+    #sidebarOverlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.5);
+      z-index: 1040;
+    }
+
+    /* Sidebar itself */
+    #profileSidebar {
+      position: fixed;
+      top: 0;
+      right: -280px; 
+      width: 280px;
+      height: 100vh;
+      background-color: /*#0047AB*/#91AC8F;
+      box-shadow: -3px 0 6px rgba(0,0,0,0.3);
+      color: white;
+      transition: right 0.3s ease;
+      z-index: 1050;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Sidebar visible */
+    #profileSidebar.active {
+      right: 0;
+    }
+
+    /* Sidebar header */
+    #profileSidebar h3 {
+      margin-bottom: 1rem;
+    }
+
+    /* Sidebar links */
+    #profileSidebar a {
+      color: white;
+      text-decoration: none;
+      padding: 10px 0;
+      font-weight: 600;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      transition: color 0.2s;
+    }
+
+    #profileSidebar a:hover {
+      color: black;
+    }
+
+    /* Responsive fixes */
+    @media (max-width: 576px) {
+      #profileSidebar {
+        width: 100%;
+      }
+      .profile-container {
+        font-size: 2.2rem;
+        margin-left: 10px;
+      }
+    }
+.hero-section {
+  background-image: url('images/home2.jpg'); /* Replace with your image path */
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  color: white;
+}
+
+.hero-section::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.3); /* Dark overlay for readability */
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  padding-left: 5%;
+  max-width: 600px;
+}
+
+.hero-content h2 {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  margin: 0.5rem 0 1.5rem;
+  line-height: 1.2;
+}
+
+.hero-content .btn {
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: 500;
+  border-radius: 8px;
+  margin-right: 15px;
+  transition: all 0.2s ease-in-out;
+}
+
+
+.btn-discover {
+  background: transparent;
+  border: 1.5px solid white;
+  color: white;
+}
+
+.btn-discover:hover {
+  background-color: white;
+  color: black;
+}
+.attentive-service-section {
+  background-color: white;
+}
+
+.attentive-service-section h3 {
+  font-size: 6rem;
+  font-weight: bold;
+  color: black;
+}
+
+.attentive-service-section p {
+  font-size: 1.5rem;
+  color:black;
+}
+.custom-btn {
+  background-color: #4CAF50; 
+  color: white;
+  border: none;
+  transition: background-color 0.3s ease;
+}
+
+.custom-btn:hover {
+  background-color: #45a049; 
+}
+.custom-btn {
+  background-color: #4CAF50; 
+  color: white;
+  border: none;
+  transition: background-color 0.3s ease;
+  cursor: pointer;
+}
+
+.custom-btn:hover {
+  background-color: #45a049; 
+}
+
+.honors-section {
+  background-color: white;
+}
+
+.section-title {
+  font-size: 3rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.section-subtitle {
+  font-size: 1rem;
+  color: #333;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.honor-icon {
+  width: 100px;
+  height: auto;
+}
+
+.honor-number {
+  font-size: 4rem;
+  font-weight: 900;
+  background: linear-gradient(to top, #555 50%, black 50%);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.honor-label {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+
+
